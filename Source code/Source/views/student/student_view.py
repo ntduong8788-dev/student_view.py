@@ -1,6 +1,7 @@
 import tkinter as tk  
 
 def open_student_view():
+
     window = tk.Toplevel()
     window.title("Student Management")
     window.geometry("400x400")
